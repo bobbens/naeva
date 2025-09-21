@@ -2,7 +2,7 @@
 <ship name="Civ. Starbridge [S]">
  <points>1</points>
  <base_type>starsbridge</base_type>
- <gfx sx="8" sy="9" format="webp">starsbridge</gfx>
+ <gfx sx="8" sy="9" format="webp">starbridge</gfx>
  <sound>engine</sound>
  <class display="Corvette">Courier</class>
  <price>600000</price>
