@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tech name="IDAs">
- <item>Civ. Worm [S]</item>
- <item>Civ. Belyana [S]</item>
- <item>O.w. Scythe [S]</item>
- <item>O.w. Kraken [S]</item>
- <item>Asc. Combine [S]</item>
- <item>Aur. Labrys [S]</item>
- <item>Pir. Walrus [S]</item>
- <item>Ron. Triceratops [S]</item>
- <item>W.G. Hammerhead [S]</item>
- <item>Ins. Sickle [S]</item>
- <item>Ins. Mastodon [S]</item>
- <item>Fed. Mace [S]</item>
- <item>Fed. Cross [S]</item>
+ <item>Civ. Worm</item>
+ <item>Civ. Belyana</item>
+ <item>O.w. Scythe</item>
+ <item>O.w. Kraken</item>
+ <item>Asc. Combine</item>
+ <item>Aur. Labrys</item>
+ <item>Pir. Walrus</item>
+ <item>Ron. Triceratops</item>
+ <item>W.G. Hammerhead</item>
+ <item>Ins. Sickle</item>
+ <item>Ins. Mastodon</item>
+ <item>Mil. Mace</item>
+ <item>Mil. Cross</item>
 </tech>

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Aur. Muskrat [S]">
+<ship name="Aur. Muskrat">
  <points>1</points>
  <base_type>muskrat</base_type>
  <gfx sx="8" sy="9" format="webp">muskrat_aurora</gfx>

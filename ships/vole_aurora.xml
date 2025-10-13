@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<ship name="Aur. Vole [S]">
+<ship name="Aur. Vole">
  <points>1</points>
  <base_type>vole</base_type>
  <gfx sx="8" sy="9" format="webp">vole_aurora</gfx>
