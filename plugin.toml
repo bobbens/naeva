@@ -1,0 +1,19 @@
+identifier = "Naeva"
+name = "Naeva"
+author = "RavelinW"
+version = "0.0.1"
+abstract = "A total conversion for Naev that adds a reimagined Novaverse."
+license = "CC-by-sa-nc 4.0"
+release_status = "development"
+tags = [ "ev-nova", "tc", ]
+#image_url = "" # TODO
+naev_version = ">=0.13.0, <0.14.0"
+priority = 1
+source = { git = "https://github.com/triskelion-voidsaints/naeva.git" }
+whitelist = [
+   "^events/hypergate.lua",
+   "^events/wormhole.lua",
+]
+blacklist = [
+   "^gfx/ship3d/*",
+]
